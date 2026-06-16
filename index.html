@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Card</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        overflow: hidden;
+    }
+
+    .card {
+        width: 400px;
+        background: white;
+        border-radius: 20px;
+        padding: 30px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%,100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    h1 {
+        color: #ff4081;
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+    }
+
+    .cake {
+        font-size: 80px;
+        margin: 15px 0;
+    }
+
+    p {
+        color: #555;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    button {
+        background: #ff4081;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 30px;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #e91e63;
+        transform: scale(1.05);
+    }
+
+    #message {
+        margin-top: 20px;
+        color: #4caf50;
+        font-weight: bold;
+        display: none;
+    }
+
+    .balloon {
+        position: absolute;
+        bottom: -150px;
+        font-size: 40px;
+        animation: rise 10s linear infinite;
+    }
+
+    @keyframes rise {
+        from {
+            transform: translateY(0);
+        }
+        to {
+            transform: translateY(-120vh);
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="balloon" style="left:10%; animation-delay:0s;">🎈</div>
+<div class="balloon" style="left:30%; animation-delay:2s;">🎈</div>
+<div class="balloon" style="left:50%; animation-delay:4s;">🎈</div>
+<div class="balloon" style="left:70%; animation-delay:1s;">🎈</div>
+<div class="balloon" style="left:90%; animation-delay:3s;">🎈</div>
+
+<div class="card">
+    <h1>🎉 Happy Birthday! 🎉</h1>
+    <div class="cake">🎂</div>
+    <p>
+        Wishing you a day filled with happiness, laughter,
+        and unforgettable memories. May all your dreams come true!
+    </p>
+
+    <button onclick="showMessage()">Open Your Surprise</button>
+
+    <div id="message">
+        🎁 Have an amazing year ahead filled with success, health, and joy! 🎁
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
